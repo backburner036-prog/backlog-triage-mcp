@@ -68,3 +68,5 @@ step is intentionally not done by the build lane.
 MIT — see `LICENSE`.
 
 **Docs:** [Development guide](docs/DEVELOPMENT.md)
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)
