@@ -66,3 +66,5 @@ step is intentionally not done by the build lane.
 ## License
 
 MIT — see `LICENSE`.
+
+**Docs:** [Development guide](docs/DEVELOPMENT.md)
