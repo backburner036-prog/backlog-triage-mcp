@@ -1,5 +1,7 @@
 # Backlog Triage MCP
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 A Forge app that exposes Jira backlog triage as tools on the Atlassian MCP
 server — so any MCP-compatible AI agent (Rovo Studio, Claude, Cursor, …)
 can answer "what in our backlog needs attention first?" with real data
